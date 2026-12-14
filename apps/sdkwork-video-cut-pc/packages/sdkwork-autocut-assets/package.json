@@ -22,7 +22,9 @@
     "@sdkwork/autocut-commons": "workspace:*",
     "@sdkwork/autocut-services": "workspace:*",
     "@sdkwork/autocut-types": "workspace:*",
-    "lucide-react": "catalog:",
+    "lucide-react": "catalog:"
+  },
+  "peerDependencies": {
     "react": "catalog:"
   }
 }

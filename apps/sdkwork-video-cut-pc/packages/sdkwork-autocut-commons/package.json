@@ -22,7 +22,9 @@
     "@sdkwork/autocut-services": "workspace:*",
     "@sdkwork/autocut-types": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }

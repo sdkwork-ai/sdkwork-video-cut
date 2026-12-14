@@ -21,7 +21,9 @@
   "dependencies": {
     "@sdkwork/autocut-commons": "workspace:*",
     "@sdkwork/autocut-services": "workspace:*",
-    "@sdkwork/autocut-types": "workspace:*",
+    "@sdkwork/autocut-types": "workspace:*"
+  },
+  "peerDependencies": {
     "react": "catalog:"
   }
 }

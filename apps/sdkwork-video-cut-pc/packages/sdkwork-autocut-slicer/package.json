@@ -25,8 +25,10 @@
     "@sdkwork/autocut-types": "workspace:*",
     "lucide-react": "catalog:",
     "pixi.js": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:",
     "react-router-dom": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
