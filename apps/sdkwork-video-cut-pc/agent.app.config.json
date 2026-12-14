@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-video-cut-pc",
+    "name": "sdkwork-video-cut-pc",
+    "displayName": "SDKWork Video Cut Pc",
+    "description": "SDKWork Video Cut SDKWork application.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-video-cut",
+    "appType": "APP_REACT",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-video-cut",
+    "platform": "WEB",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "web",
+    "framework": "react",
+    "defaultPlatform": "WEB",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "WEB"
+    ],
+    "installPlatforms": [
+      "WEB"
+    ]
+  }
+}

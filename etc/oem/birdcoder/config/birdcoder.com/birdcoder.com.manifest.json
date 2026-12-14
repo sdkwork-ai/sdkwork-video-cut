@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "9cd28be9053b713bb45048b9a004ee0f5284e251b06ad5909dc377a55b613029",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "7839786d417c12de9fa2bc7383edbbbbefcf9c96a29b2aeb11e7879f05099d51",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "9c6cf9fd508c9cca341e95dc775621e6c4d0e421244cdcd879e49a2211d4fb58",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "100e27c3eceef9e9bd1a1e0de01ddac714e272be4510446ab53e8c3e68d446de",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "e47f9ce9aa693a469c8bd6e4529728d83b3b4b7b01533b157776002a758a2d7e",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "85090f191a98db54fdd59c689be4b7d564215b6ac5eacc51369f03a8c34cef0b",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "b5bb2ea125b371c5adb2a1f2b14e03e1b2f3419c99cd131d6b73cf744348ce85",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "f335c42646d0453bf4d0f5dcd04ed906953d59d06bb08c36fe2ae46abad98ced",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "c81539146479cdd4ea9b609c64623e7e4cf8ddc8a94bce276961b71de835d62f",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "12562f42bf4ca6bba67b30cb3b6f9da26d144449676dd063bde0798597c1c77a",
+      "surfaceId": "sdkwork-video-cut-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-cut-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "41553bc4a02947746c5ff62ab48967e80b9aa37c978fff48b6e9434fbdcecb59",
+      "surfaceId": "sdkwork-video-cut-pc"
+    }
+  ]
+}
