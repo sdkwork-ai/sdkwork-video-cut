@@ -141,5 +141,6 @@ catalog:
   ai: ^6.0.175
   "pixi.js": ^8.18.1
 overrides:
+  "@sdkwork/sdk-common": workspace:*
   react: 19.3.1
   react-dom: 19.3.1
